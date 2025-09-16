@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import React, { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Download, Rocket, RefreshCw, ExternalLink, Code, Palette, DollarSign } from 'lucide-react'
 import DeploymentModal from './DeploymentModal'

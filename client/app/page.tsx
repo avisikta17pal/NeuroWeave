@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import React, { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Sparkles, Zap, Rocket, Brain } from 'lucide-react'
 import IdeaInput from './components/IdeaInput'
