@@ -1,23 +1,7 @@
 // Comprehensive type definitions for NeuroWeave
 
-declare module 'react' {
-  export const useState: any
-  export const useEffect: any
-  export const useCallback: any
-  export const useMemo: any
-  export const useRef: any
-  export namespace React {
-    interface ReactNode {}
-    interface FormEvent {}
-  }
-  const React: any
-  export = React
-}
-
-declare module 'react-dom' {
-  const ReactDOM: any
-  export = ReactDOM
-}
+// React and ReactDOM types are handled by @types/react and @types/react-dom
+// No need to redeclare them here
 
 declare module 'framer-motion' {
   export const motion: any

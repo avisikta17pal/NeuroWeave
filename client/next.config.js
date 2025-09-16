@@ -1,8 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    appDir: true,
-  },
+  // App directory is now stable in Next.js 14, no experimental flag needed
   images: {
     domains: ['localhost'],
   },
@@ -21,7 +19,7 @@ const nextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
-  swcMinify: false,
+  swcMinify: true,
 }
 
 module.exports = nextConfig

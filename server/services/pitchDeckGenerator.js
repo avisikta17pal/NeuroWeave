@@ -111,7 +111,7 @@ class PitchDeckGenerator {
       'ai': 'artificial intelligence'
     }
     
-    const nameLower = name.toLowerCase()
+    const nameLower = _name.toLowerCase()
     for (const [key, value] of Object.entries(domains)) {
       if (nameLower.includes(key)) return value
     }

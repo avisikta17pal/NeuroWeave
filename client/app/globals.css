@@ -1,4 +1,5 @@
 /* NeuroWeave Global Styles */
+
 /* Tailwind CSS directives */
 @tailwind base;
 @tailwind components;
@@ -13,7 +14,7 @@
     body {
         background-color: #0a0a0a;
         color: white;
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
         -webkit-font-smoothing: antialiased;
         -moz-osx-font-smoothing: grayscale;
     }
@@ -21,34 +22,31 @@
 
 /* Component layer - Reusable component styles */
 @layer components {
-
     /* Neon border effect */
     .neon-border {
         border: 1px solid #00f5ff;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), 0 0 10px rgba(0, 245, 255, 0.3);
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -1px rgb(0 0 0 / 6%), 0 0 10px rgb(0 245 255 / 30%);
     }
 
     /* Neon glow text effect */
     .neon-glow {
         color: #00f5ff;
-        text-shadow: 0 0 10px rgba(0, 245, 255, 0.8);
+        text-shadow: 0 0 10px rgb(0 245 255 / 80%);
     }
 
     /* Gradient text effect */
     .gradient-text {
         background: linear-gradient(to right, #00f5ff, #8b5cf6, #f472b6);
         background-clip: text;
-        -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         color: transparent;
     }
 
     /* Glass morphism effect */
     .glass-effect {
-        background-color: rgba(255, 255, 255, 0.05);
+        background-color: rgb(255 255 255 / 5%);
         backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border: 1px solid rgba(255, 255, 255, 0.1);
+        border: 1px solid rgb(255 255 255 / 10%);
     }
 
     /* Hover lift animation */
@@ -58,13 +56,12 @@
 
     .hover-lift:hover {
         transform: scale(1.05);
-        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%);
     }
 }
 
 /* Utilities layer - Custom utility classes */
 @layer utilities {
-
     /* Neon color utilities */
     .text-neon-blue {
         color: #00f5ff;
@@ -153,10 +150,9 @@
 }
 
 @keyframes float {
-
     0%,
     100% {
-        transform: translateY(0px);
+        transform: translateY(0);
     }
 
     50% {
@@ -176,7 +172,6 @@
 
 /* Responsive design helpers */
 @media (prefers-reduced-motion: reduce) {
-
     .animate-pulse-neon,
     .animate-float,
     .animate-glow,
@@ -188,7 +183,6 @@
 
 /* Print styles */
 @media print {
-
     .neon-border,
     .neon-glow,
     .glass-effect {

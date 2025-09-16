@@ -1,16 +1,7 @@
 // Global type declarations for NeuroWeave
 
-declare module 'react' {
-  import * as React from 'react'
-  export = React
-  export as namespace React
-}
-
-declare module 'react-dom' {
-  import * as ReactDOM from 'react-dom'
-  export = ReactDOM
-  export as namespace ReactDOM
-}
+// React types are handled by @types/react and @types/react-dom
+// No need to redeclare them here
 
 declare module 'framer-motion' {
   export const motion: any
