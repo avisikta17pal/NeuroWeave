@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-09-14T21:37:25.503Z",
+  "testSuite": {
+    "passed": 0,
+    "failed": 7,
+    "successRate": "0.0"
+  },
+  "demoScenarios": [],
+  "systemInfo": {
+    "nodeVersion": "v22.17.0",
+    "platform": "win32",
+    "arch": "x64",
+    "memory": {
+      "rss": 52064256,
+      "heapTotal": 14254080,
+      "heapUsed": 10472608,
+      "external": 3436346,
+      "arrayBuffers": 67744
+    }
+  },
+  "recommendations": [
+    "Some tests failed - check service connectivity"
+  ]
+}

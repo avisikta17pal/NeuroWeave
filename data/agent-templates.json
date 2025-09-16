@@ -1,0 +1,183 @@
+{
+  "agentWorkflows": {
+    "standard": {
+      "name": "Standard Startup Generation",
+      "description": "Complete startup analysis with all 5 agents",
+      "agents": ["product", "design", "tech", "finance", "marketing"],
+      "estimatedTime": "15-30 seconds",
+      "outputs": [
+        "Market analysis and user personas",
+        "UI/UX design system and wireframes", 
+        "Technical architecture and stack",
+        "Business model and pricing",
+        "Go-to-market strategy"
+      ]
+    },
+    "technical": {
+      "name": "Technical Focus",
+      "description": "Deep technical analysis for complex products",
+      "agents": ["product", "tech", "finance"],
+      "estimatedTime": "10-20 seconds",
+      "outputs": [
+        "Technical feasibility analysis",
+        "Architecture recommendations",
+        "Development cost estimates"
+      ]
+    },
+    "business": {
+      "name": "Business Focus", 
+      "description": "Market and business model analysis",
+      "agents": ["product", "finance", "marketing"],
+      "estimatedTime": "10-20 seconds",
+      "outputs": [
+        "Market opportunity assessment",
+        "Revenue model recommendations",
+        "Launch strategy planning"
+      ]
+    }
+  },
+  
+  "agentCapabilities": {
+    "product": {
+      "name": "Product Agent",
+      "description": "Market research and product strategy specialist",
+      "capabilities": [
+        "Market size estimation and analysis",
+        "Competitive landscape research", 
+        "User persona development",
+        "Feature prioritization",
+        "Product-market fit assessment",
+        "User story creation"
+      ],
+      "outputs": [
+        "Market analysis report",
+        "User personas and segments",
+        "Feature roadmap",
+        "Competitive positioning"
+      ],
+      "processingTime": "3-5 seconds"
+    },
+    
+    "design": {
+      "name": "Design Agent",
+      "description": "UI/UX design and brand identity expert",
+      "capabilities": [
+        "Design system creation",
+        "User experience mapping",
+        "Wireframe generation",
+        "Brand identity development",
+        "Accessibility compliance",
+        "Responsive design planning"
+      ],
+      "outputs": [
+        "Design system guidelines",
+        "User flow diagrams",
+        "Wireframe mockups",
+        "Brand style guide"
+      ],
+      "processingTime": "2-4 seconds"
+    },
+    
+    "tech": {
+      "name": "Tech Agent", 
+      "description": "Technical architecture and implementation specialist",
+      "capabilities": [
+        "Technology stack selection",
+        "System architecture design",
+        "Database schema planning",
+        "Security framework design",
+        "Scalability planning",
+        "API design"
+      ],
+      "outputs": [
+        "Technical architecture",
+        "Technology recommendations",
+        "Database design",
+        "Security implementation plan"
+      ],
+      "processingTime": "4-6 seconds"
+    },
+    
+    "finance": {
+      "name": "Finance Agent",
+      "description": "Business model and financial planning expert", 
+      "capabilities": [
+        "Revenue model design",
+        "Cost structure analysis",
+        "Pricing strategy development",
+        "Financial projections",
+        "Funding requirements assessment",
+        "Break-even analysis"
+      ],
+      "outputs": [
+        "Business model canvas",
+        "Financial projections",
+        "Pricing recommendations",
+        "Funding strategy"
+      ],
+      "processingTime": "3-5 seconds"
+    },
+    
+    "marketing": {
+      "name": "Marketing Agent",
+      "description": "Go-to-market and growth strategy specialist",
+      "capabilities": [
+        "Brand positioning strategy",
+        "Marketing channel selection",
+        "Growth hacking tactics",
+        "Launch planning",
+        "Customer acquisition strategy",
+        "Metrics and KPI definition"
+      ],
+      "outputs": [
+        "Go-to-market strategy",
+        "Marketing channel plan",
+        "Brand messaging framework",
+        "Launch timeline"
+      ],
+      "processingTime": "2-4 seconds"
+    }
+  },
+  
+  "industryTemplates": {
+    "healthcare": {
+      "keywords": ["health", "medical", "wellness", "therapy", "mental"],
+      "marketSize": "$350B+ global healthcare market",
+      "regulations": ["HIPAA", "FDA", "GDPR"],
+      "commonFeatures": ["Patient data tracking", "Telemedicine", "Health analytics", "Compliance reporting"],
+      "techStack": ["React Native", "Node.js", "PostgreSQL", "AWS", "FHIR"]
+    },
+    
+    "fintech": {
+      "keywords": ["finance", "payment", "banking", "investment", "crypto"],
+      "marketSize": "$460B+ global fintech market", 
+      "regulations": ["PCI DSS", "SOX", "KYC", "AML"],
+      "commonFeatures": ["Payment processing", "Risk assessment", "Fraud detection", "Compliance monitoring"],
+      "techStack": ["React", "Node.js", "PostgreSQL", "Stripe", "Plaid"]
+    },
+    
+    "ecommerce": {
+      "keywords": ["shop", "marketplace", "retail", "commerce", "store"],
+      "marketSize": "$6.2T+ global e-commerce market",
+      "regulations": ["GDPR", "CCPA", "PCI DSS"],
+      "commonFeatures": ["Product catalog", "Shopping cart", "Payment gateway", "Order management"],
+      "techStack": ["React", "Node.js", "MongoDB", "Stripe", "AWS"]
+    },
+    
+    "education": {
+      "keywords": ["education", "learning", "course", "training", "school"],
+      "marketSize": "$280B+ global edtech market",
+      "regulations": ["FERPA", "COPPA", "GDPR"],
+      "commonFeatures": ["Learning management", "Progress tracking", "Assessment tools", "Certification"],
+      "techStack": ["React", "Node.js", "MongoDB", "WebRTC", "AWS"]
+    },
+    
+    "saas": {
+      "keywords": ["software", "platform", "tool", "service", "automation"],
+      "marketSize": "$195B+ global SaaS market",
+      "regulations": ["SOC 2", "GDPR", "ISO 27001"],
+      "commonFeatures": ["User management", "Analytics dashboard", "API access", "Integration hub"],
+      "techStack": ["React", "Node.js", "PostgreSQL", "Redis", "Docker"]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+version: '3.8'
+
+services:
+  neuroweave-client:
+    build:
+      context: ../client
+      dockerfile: ../deploy/Dockerfile.client
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_API_URL=http://neuroweave-server:3001
+    depends_on:
+      - neuroweave-server
+    networks:
+      - neuroweave-network
+    restart: unless-stopped
+
+  neuroweave-server:
+    build:
+      context: ../server
+      dockerfile: ../deploy/Dockerfile.server
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      - MONGODB_URI=mongodb://neuroweave:neuroweave123@mongodb:27017/neuroweave
+      - REDIS_URL=redis://redis:6379
+      - FRONTEND_URL=http://neuroweave-client:3000
+    volumes:
+      - ../data:/app/data
+    depends_on:
+      - mongodb
+      - redis
+    networks:
+      - neuroweave-network
+    restart: unless-stopped
+
+  mongodb:
+    image: mongo:7.0
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=neuroweave
+      - MONGO_INITDB_ROOT_PASSWORD=neuroweave123
+      - MONGO_INITDB_DATABASE=neuroweave
+    volumes:
+      - mongodb_data:/data/db
+      - ./init-mongo.js:/docker-entrypoint-initdb.d/init-mongo.js:ro
+    networks:
+      - neuroweave-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.2-alpine
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes --requirepass neuroweave123
+    volumes:
+      - redis_data:/data
+    networks:
+      - neuroweave-network
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.prod.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - neuroweave-client
+      - neuroweave-server
+    networks:
+      - neuroweave-network
+    restart: unless-stopped
+
+volumes:
+  mongodb_data:
+  redis_data:
+
+networks:
+  neuroweave-network:
+    driver: bridge

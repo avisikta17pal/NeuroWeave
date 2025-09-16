@@ -1,0 +1,200 @@
+/* NeuroWeave Global Styles */
+/* Tailwind CSS directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base layer - Global resets and typography */
+@layer base {
+    * {
+        border-color: theme('colors.gray.200');
+    }
+
+    body {
+        background-color: #0a0a0a;
+        color: white;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* Component layer - Reusable component styles */
+@layer components {
+
+    /* Neon border effect */
+    .neon-border {
+        border: 1px solid #00f5ff;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), 0 0 10px rgba(0, 245, 255, 0.3);
+    }
+
+    /* Neon glow text effect */
+    .neon-glow {
+        color: #00f5ff;
+        text-shadow: 0 0 10px rgba(0, 245, 255, 0.8);
+    }
+
+    /* Gradient text effect */
+    .gradient-text {
+        background: linear-gradient(to right, #00f5ff, #8b5cf6, #f472b6);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+    }
+
+    /* Glass morphism effect */
+    .glass-effect {
+        background-color: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Hover lift animation */
+    .hover-lift {
+        transition: transform 300ms ease-in-out, box-shadow 300ms ease-in-out;
+    }
+
+    .hover-lift:hover {
+        transform: scale(1.05);
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    }
+}
+
+/* Utilities layer - Custom utility classes */
+@layer utilities {
+
+    /* Neon color utilities */
+    .text-neon-blue {
+        color: #00f5ff;
+    }
+
+    .text-neon-purple {
+        color: #8b5cf6;
+    }
+
+    .text-neon-pink {
+        color: #f472b6;
+    }
+
+    .text-neon-green {
+        color: #10b981;
+    }
+
+    .bg-neon-blue {
+        background-color: #00f5ff;
+    }
+
+    .bg-neon-purple {
+        background-color: #8b5cf6;
+    }
+
+    .bg-neon-pink {
+        background-color: #f472b6;
+    }
+
+    .bg-neon-green {
+        background-color: #10b981;
+    }
+
+    .border-neon-blue {
+        border-color: #00f5ff;
+    }
+
+    .border-neon-purple {
+        border-color: #8b5cf6;
+    }
+
+    .border-neon-pink {
+        border-color: #f472b6;
+    }
+
+    .border-neon-green {
+        border-color: #10b981;
+    }
+
+    /* Dark theme utilities */
+    .bg-dark-900 {
+        background-color: #0a0a0a;
+    }
+
+    .bg-dark-800 {
+        background-color: #1a1a1a;
+    }
+
+    .bg-dark-700 {
+        background-color: #2a2a2a;
+    }
+
+    /* Animation utilities */
+    .animate-pulse-neon {
+        animation: pulse-neon 2s ease-in-out infinite alternate;
+    }
+
+    .animate-float {
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .animate-glow {
+        animation: glow 2s ease-in-out infinite alternate;
+    }
+}
+
+/* Custom keyframe animations */
+@keyframes pulse-neon {
+    0% {
+        box-shadow: 0 0 5px #00f5ff, 0 0 10px #00f5ff, 0 0 15px #00f5ff;
+    }
+
+    100% {
+        box-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff, 0 0 30px #00f5ff;
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #8b5cf6, 0 0 10px #8b5cf6;
+    }
+
+    100% {
+        text-shadow: 0 0 10px #8b5cf6, 0 0 20px #8b5cf6, 0 0 30px #8b5cf6;
+    }
+}
+
+/* Responsive design helpers */
+@media (prefers-reduced-motion: reduce) {
+
+    .animate-pulse-neon,
+    .animate-float,
+    .animate-glow,
+    .hover-lift {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* Print styles */
+@media print {
+
+    .neon-border,
+    .neon-glow,
+    .glass-effect {
+        border: 1px solid #000;
+        box-shadow: none;
+        background: white;
+        color: black;
+    }
+}

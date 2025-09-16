@@ -1,0 +1,122 @@
+{
+  "sampleStartups": [
+    {
+      "id": "mindful-ai",
+      "name": "MindfulAI",
+      "tagline": "Your AI-powered mental wellness companion",
+      "originalIdea": "AI-powered mental health companion",
+      "businessModel": {
+        "problem": "Mental health support is expensive, inaccessible, and often unavailable when needed most",
+        "solution": "AI-driven personalized therapy sessions, mood tracking, and 24/7 crisis support with human oversight",
+        "market": "Global mental health app market valued at $5.6B by 2026, growing at 23.6% CAGR",
+        "monetization": "Freemium model: Free basic features, $9.99/month premium with unlimited AI sessions"
+      },
+      "techStack": ["React Native", "Node.js", "TensorFlow.js", "MongoDB", "WebRTC", "AWS"],
+      "features": [
+        "AI-powered mood tracking and analysis",
+        "Personalized therapy chat sessions",
+        "Guided meditation and mindfulness library",
+        "Crisis intervention and emergency support",
+        "Progress analytics and insights",
+        "Community support groups and forums"
+      ],
+      "apiEndpoints": [
+        { "method": "GET", "path": "/api/user/mood", "description": "Get user mood history and trends" },
+        { "method": "POST", "path": "/api/chat/session", "description": "Start AI therapy session" },
+        { "method": "GET", "path": "/api/meditations", "description": "Get personalized meditation library" },
+        { "method": "POST", "path": "/api/crisis/alert", "description": "Trigger crisis support protocol" }
+      ],
+      "marketAnalysis": {
+        "targetAudience": "Adults 18-45 seeking accessible mental health support",
+        "competitors": ["Headspace", "Calm", "BetterHelp", "Talkspace"],
+        "uniqueValue": "AI-powered personalization with real-time crisis intervention"
+      }
+    },
+    {
+      "id": "eco-track",
+      "name": "EcoTrack",
+      "tagline": "Smart solutions for sustainable living",
+      "originalIdea": "Sustainable fashion marketplace",
+      "businessModel": {
+        "problem": "Consumers struggle to make sustainable choices due to lack of transparency and convenience",
+        "solution": "AI-powered platform connecting eco-conscious consumers with verified sustainable brands",
+        "market": "Global sustainable fashion market expected to reach $15B by 2030",
+        "monetization": "Commission-based: 8% transaction fee plus premium seller subscriptions"
+      },
+      "techStack": ["React", "Node.js", "PostgreSQL", "Stripe", "AWS", "Docker"],
+      "features": [
+        "Sustainability scoring algorithm",
+        "Brand verification system",
+        "Carbon footprint calculator",
+        "Personalized recommendations",
+        "Community reviews and ratings",
+        "Impact tracking dashboard"
+      ],
+      "apiEndpoints": [
+        { "method": "GET", "path": "/api/products", "description": "Get sustainable product catalog" },
+        { "method": "POST", "path": "/api/orders", "description": "Create new order" },
+        { "method": "GET", "path": "/api/sustainability/score", "description": "Get product sustainability score" },
+        { "method": "POST", "path": "/api/reviews", "description": "Submit product review" }
+      ],
+      "marketAnalysis": {
+        "targetAudience": "Environmentally conscious consumers aged 25-45",
+        "competitors": ["ThredUp", "Vestiaire Collective", "The RealReal"],
+        "uniqueValue": "AI-powered sustainability verification with transparent impact metrics"
+      }
+    },
+    {
+      "id": "team-sync",
+      "name": "TeamSync",
+      "tagline": "Revolutionizing productivity with smart technology",
+      "originalIdea": "Remote team productivity tool",
+      "businessModel": {
+        "problem": "Remote teams struggle with coordination, communication, and productivity tracking",
+        "solution": "AI-powered workspace that optimizes team collaboration and automates routine tasks",
+        "market": "Global team collaboration software market valued at $31B by 2025",
+        "monetization": "Subscription tiers: Basic ($9.99), Pro ($19.99), Enterprise ($49.99) per user/month"
+      },
+      "techStack": ["React", "Node.js", "MongoDB", "Socket.io", "Redis", "AWS"],
+      "features": [
+        "Smart task prioritization",
+        "Automated meeting scheduling",
+        "Real-time collaboration tools",
+        "Productivity analytics",
+        "Integration hub",
+        "AI-powered insights"
+      ],
+      "apiEndpoints": [
+        { "method": "GET", "path": "/api/teams", "description": "Get team information" },
+        { "method": "POST", "path": "/api/tasks", "description": "Create new task" },
+        { "method": "GET", "path": "/api/analytics/productivity", "description": "Get productivity metrics" },
+        { "method": "POST", "path": "/api/meetings/schedule", "description": "Schedule team meeting" }
+      ],
+      "marketAnalysis": {
+        "targetAudience": "Remote teams and distributed organizations",
+        "competitors": ["Slack", "Microsoft Teams", "Asana", "Monday.com"],
+        "uniqueValue": "AI-powered automation with predictive productivity optimization"
+      }
+    }
+  ],
+  "agentTemplates": {
+    "productAgent": {
+      "capabilities": ["Market research", "Feature prioritization", "User story creation", "Competitive analysis"],
+      "outputs": ["Market size estimation", "Feature roadmap", "User personas", "Product requirements"]
+    },
+    "designAgent": {
+      "capabilities": ["UI/UX design", "Wireframing", "Brand identity", "Design systems"],
+      "outputs": ["Design system", "User flow maps", "Wireframes", "Brand guidelines"]
+    },
+    "techAgent": {
+      "capabilities": ["Architecture design", "Tech stack selection", "Database design", "Security planning"],
+      "outputs": ["System architecture", "Technology recommendations", "Database schema", "Security framework"]
+    },
+    "financeAgent": {
+      "capabilities": ["Revenue modeling", "Cost analysis", "Pricing strategy", "Funding assessment"],
+      "outputs": ["Business model canvas", "Financial projections", "Pricing tiers", "Investment requirements"]
+    },
+    "marketingAgent": {
+      "capabilities": ["Brand positioning", "Channel strategy", "Growth hacking", "Launch planning"],
+      "outputs": ["Go-to-market strategy", "Marketing channels", "Brand messaging", "Launch timeline"]
+    }
+  }
+}
